@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "kode": "IF101",
+    "nama": "Pemrograman Web",
+    "sks": 3,
+    "semester": 3
+  },
+  {
+    "id": 2,
+    "kode": "IF102",
+    "nama": "Basis Data",
+    "sks": 3,
+    "semester": 3
+  },
+  {
+    "id": 3,
+    "kode": "IF103",
+    "nama": "Struktur Data",
+    "sks": 3,
+    "semester": 3
+  },
+  {
+    "id": 4,
+    "kode": "IF104",
+    "nama": "Jaringan Komputer",
+    "sks": 3,
+    "semester": 4
+  },
+  {
+    "id": 5,
+    "kode": "IF105",
+    "nama": "Pemrograman Mobile",
+    "sks": 3,
+    "semester": 5
+  },
+  {
+    "id": 6,
+    "kode": "IF106",
+    "nama": "Kecerdasan Buatan",
+    "sks": 3,
+    "semester": 5
+  },
+  {
+    "id": 7,
+    "kode": "SI101",
+    "nama": "Analisis Sistem",
+    "sks": 3,
+    "semester": 4
+  },
+  {
+    "id": 8,
+    "kode": "DKV101",
+    "nama": "Desain Grafis",
+    "sks": 2,
+    "semester": 2
+  },
+  {
+    "id": 9,
+    "kode": "IF107",
+    "nama": "Cloud Computing",
+    "sks": 3,
+    "semester": 6
+  },
+  {
+    "id": 10,
+    "kode": "IF108",
+    "nama": "Keamanan Sistem",
+    "sks": 2,
+    "semester": 6
+  },
+  {
+    "id": 11,
+    "kode": "SI102",
+    "nama": "Manajemen Proyek Sistem Informasi",
+    "sks": 3,
+    "semester": 5
+  }
+]

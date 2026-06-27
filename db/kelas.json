@@ -1,0 +1,109 @@
+[
+  {
+    "id": 1,
+    "kode": "TI-3A",
+    "nama": "Teknik Informatika 3A",
+    "waliKelas": "Dr. Rahmat Hidayat",
+    "ruang": "Lab 301",
+    "mata_kuliah_id": 1,
+    "dosen_id": 1,
+    "mahasiswa_ids": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": 2,
+    "kode": "SI-3B",
+    "nama": "Sistem Informasi 3B",
+    "waliKelas": "Dewi Kartika, M.Kom",
+    "ruang": "Ruang 204",
+    "mata_kuliah_id": 2,
+    "dosen_id": 2,
+    "mahasiswa_ids": [
+      2,
+      4,
+      5
+    ]
+  },
+  {
+    "id": 3,
+    "kode": "TI-3B",
+    "nama": "Teknik Informatika 3B",
+    "waliKelas": "Agus Setiawan, M.Cs",
+    "ruang": "Lab 302",
+    "mata_kuliah_id": 3,
+    "dosen_id": 3,
+    "mahasiswa_ids": [
+      1,
+      6,
+      7
+    ]
+  },
+  {
+    "id": 4,
+    "kode": "MI-2A",
+    "nama": "Manajemen Informatika 2A",
+    "waliKelas": "Nina Marlina, M.Kom",
+    "ruang": "Ruang 105",
+    "mata_kuliah_id": 4,
+    "dosen_id": 4,
+    "mahasiswa_ids": [
+      3,
+      8
+    ]
+  },
+  {
+    "id": 5,
+    "kode": "SI-4A",
+    "nama": "Sistem Informasi 4A",
+    "waliKelas": "Hendra Saputra, M.Kom",
+    "ruang": "Ruang 205",
+    "mata_kuliah_id": 5,
+    "dosen_id": 5,
+    "mahasiswa_ids": [
+      5,
+      6
+    ]
+  },
+  {
+    "id": 6,
+    "kode": "DKV-2A",
+    "nama": "Desain Komunikasi Visual 2A",
+    "waliKelas": "Laras Wulandari, M.Ds",
+    "ruang": "Studio 1",
+    "mata_kuliah_id": 6,
+    "dosen_id": 6,
+    "mahasiswa_ids": [
+      7,
+      8
+    ]
+  },
+  {
+    "id": 7,
+    "kode": "TI-5A",
+    "nama": "Teknik Informatika 5A",
+    "waliKelas": "Fajar Nugroho, M.Eng",
+    "ruang": "Lab 401",
+    "mata_kuliah_id": 7,
+    "dosen_id": 7,
+    "mahasiswa_ids": [
+      1,
+      4
+    ]
+  },
+  {
+    "id": 8,
+    "kode": "SI-5B",
+    "nama": "Sistem Informasi 5B",
+    "waliKelas": "Maya Puspita, M.Kom",
+    "ruang": "Ruang 304",
+    "mata_kuliah_id": 8,
+    "dosen_id": 8,
+    "mahasiswa_ids": [
+      2,
+      5
+    ]
+  }
+]

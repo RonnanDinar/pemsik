@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nidn": "0610019001",
+    "nama": "Dr. Rahmat Hidayat",
+    "email": "rahmat@kampus.ac.id",
+    "prodi": "Teknik Informatika",
+    "max_sks": 12
+  },
+  {
+    "id": 2,
+    "nidn": "0620029102",
+    "nama": "Dewi Kartika, M.Kom",
+    "email": "dewi@kampus.ac.id",
+    "prodi": "Sistem Informasi",
+    "max_sks": 10
+  },
+  {
+    "id": 3,
+    "nidn": "0630039203",
+    "nama": "Agus Setiawan, M.Cs",
+    "email": "agus@kampus.ac.id",
+    "prodi": "Teknik Informatika",
+    "max_sks": 14
+  },
+  {
+    "id": 4,
+    "nidn": "0640049304",
+    "nama": "Nina Marlina, M.Kom",
+    "email": "nina@kampus.ac.id",
+    "prodi": "Manajemen Informatika",
+    "max_sks": 16
+  },
+  {
+    "id": 5,
+    "nidn": "0650059405",
+    "nama": "Hendra Saputra, M.Kom",
+    "email": "hendra@kampus.ac.id",
+    "prodi": "Sistem Informasi",
+    "max_sks": 8
+  },
+  {
+    "id": 6,
+    "nidn": "0660069506",
+    "nama": "Laras Wulandari, M.Ds",
+    "email": "laras@kampus.ac.id",
+    "prodi": "Desain Komunikasi Visual",
+    "max_sks": 12
+  },
+  {
+    "id": 7,
+    "nidn": "0670079607",
+    "nama": "Fajar Nugroho, M.Eng",
+    "email": "fajar@kampus.ac.id",
+    "prodi": "Teknik Informatika",
+    "max_sks": 14
+  },
+  {
+    "id": 8,
+    "nidn": "0680089708",
+    "nama": "Maya Puspita, M.Kom",
+    "email": "maya@kampus.ac.id",
+    "prodi": "Sistem Informasi",
+    "max_sks": 10
+  }
+]

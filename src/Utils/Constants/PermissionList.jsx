@@ -1,0 +1,52 @@
+export const ROLE_OPTIONS = ["admin", "mahasiswa", "dosen"];
+
+export const PERMISSION_OPTIONS = [
+  { key: "dashboard.page", label: "Akses Dashboard" },
+  { key: "mahasiswa.page", label: "Akses Menu Mahasiswa" },
+  { key: "mahasiswa.read", label: "Lihat Data Mahasiswa" },
+  { key: "mahasiswa.create", label: "Tambah Data Mahasiswa" },
+  { key: "mahasiswa.update", label: "Edit Data Mahasiswa" },
+  { key: "mahasiswa.delete", label: "Hapus Data Mahasiswa" },
+  { key: "dosen.page", label: "Akses Menu Dosen" },
+  { key: "dosen.read", label: "Lihat Data Dosen" },
+  { key: "dosen.create", label: "Tambah Data Dosen" },
+  { key: "dosen.update", label: "Edit Data Dosen" },
+  { key: "dosen.delete", label: "Hapus Data Dosen" },
+  { key: "mataKuliah.page", label: "Akses Menu Mata Kuliah" },
+  { key: "mataKuliah.read", label: "Lihat Data Mata Kuliah" },
+  { key: "mataKuliah.create", label: "Tambah Data Mata Kuliah" },
+  { key: "mataKuliah.update", label: "Edit Data Mata Kuliah" },
+  { key: "mataKuliah.delete", label: "Hapus Data Mata Kuliah" },
+  { key: "kelas.page", label: "Akses Menu Kelas" },
+  { key: "kelas.read", label: "Lihat Data Kelas" },
+  { key: "kelas.create", label: "Tambah Data Kelas" },
+  { key: "kelas.update", label: "Edit Data Kelas" },
+  { key: "kelas.delete", label: "Hapus Data Kelas" },
+  { key: "rencana-studi.page", label: "Akses Menu Rencana Studi" },
+  { key: "rencana-studi.read", label: "Lihat Data Rencana Studi" },
+  { key: "rencana-studi.create", label: "Tambah Kelas Rencana Studi" },
+  { key: "rencana-studi.update", label: "Edit Rencana Studi" },
+  { key: "rencana-studi.delete", label: "Hapus Rencana Studi" },
+  { key: "user.page", label: "Akses Menu User" },
+  { key: "user.read", label: "Lihat Data User" },
+  { key: "user.update", label: "Edit Role dan Permission User" },
+];
+
+export const DEFAULT_ROLE_PERMISSIONS = {
+  admin: PERMISSION_OPTIONS.map((permission) => permission.key),
+  mahasiswa: [
+    "dashboard.page",
+    "mahasiswa.page",
+    "mahasiswa.read",
+    "rencana-studi.page",
+    "rencana-studi.read",
+  ],
+  dosen: [
+    "dashboard.page",
+    "dosen.page",
+    "dosen.read",
+    "rencana-studi.page",
+    "rencana-studi.read",
+    "rencana-studi.update",
+  ],
+};

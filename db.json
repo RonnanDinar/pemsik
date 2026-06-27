@@ -1,0 +1,493 @@
+{
+  "dosen": [
+    {
+      "id": 1,
+      "nidn": "0610019001",
+      "nama": "Dr. Rahmat Hidayat",
+      "email": "rahmat@kampus.ac.id",
+      "prodi": "Teknik Informatika",
+      "max_sks": 12
+    },
+    {
+      "id": 2,
+      "nidn": "0620029102",
+      "nama": "Dewi Kartika, M.Kom",
+      "email": "dewi@kampus.ac.id",
+      "prodi": "Sistem Informasi",
+      "max_sks": 10
+    },
+    {
+      "id": 3,
+      "nidn": "0630039203",
+      "nama": "Agus Setiawan, M.Cs",
+      "email": "agus@kampus.ac.id",
+      "prodi": "Teknik Informatika",
+      "max_sks": 14
+    },
+    {
+      "id": 4,
+      "nidn": "0640049304",
+      "nama": "Nina Marlina, M.Kom",
+      "email": "nina@kampus.ac.id",
+      "prodi": "Manajemen Informatika",
+      "max_sks": 16
+    },
+    {
+      "id": 5,
+      "nidn": "0650059405",
+      "nama": "Hendra Saputra, M.Kom",
+      "email": "hendra@kampus.ac.id",
+      "prodi": "Sistem Informasi",
+      "max_sks": 8
+    },
+    {
+      "id": 6,
+      "nidn": "0660069506",
+      "nama": "Laras Wulandari, M.Ds",
+      "email": "laras@kampus.ac.id",
+      "prodi": "Desain Komunikasi Visual",
+      "max_sks": 12
+    },
+    {
+      "id": 7,
+      "nidn": "0670079607",
+      "nama": "Fajar Nugroho, M.Eng",
+      "email": "fajar@kampus.ac.id",
+      "prodi": "Teknik Informatika",
+      "max_sks": 14
+    },
+    {
+      "id": 8,
+      "nidn": "0680089708",
+      "nama": "Maya Puspita, M.Kom",
+      "email": "maya@kampus.ac.id",
+      "prodi": "Sistem Informasi",
+      "max_sks": 10
+    }
+  ],
+  "kelas": [
+    {
+      "id": 1,
+      "kode": "TI-3A",
+      "nama": "Teknik Informatika 3A",
+      "waliKelas": "Dr. Rahmat Hidayat",
+      "ruang": "Lab 301",
+      "mata_kuliah_id": 1,
+      "dosen_id": 1,
+      "mahasiswa_ids": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 2,
+      "kode": "SI-3B",
+      "nama": "Sistem Informasi 3B",
+      "waliKelas": "Dewi Kartika, M.Kom",
+      "ruang": "Ruang 204",
+      "mata_kuliah_id": 2,
+      "dosen_id": 2,
+      "mahasiswa_ids": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 3,
+      "kode": "TI-3B",
+      "nama": "Teknik Informatika 3B",
+      "waliKelas": "Agus Setiawan, M.Cs",
+      "ruang": "Lab 302",
+      "mata_kuliah_id": 3,
+      "dosen_id": 3,
+      "mahasiswa_ids": [
+        1,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 4,
+      "kode": "MI-2A",
+      "nama": "Manajemen Informatika 2A",
+      "waliKelas": "Dr. Rahmat Hidayat",
+      "ruang": "Ruang 105",
+      "mata_kuliah_id": 4,
+      "dosen_id": 1,
+      "mahasiswa_ids": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": 5,
+      "kode": "SI-4A",
+      "nama": "Sistem Informasi 4A",
+      "waliKelas": "Hendra Saputra, M.Kom",
+      "ruang": "Ruang 205",
+      "mata_kuliah_id": 5,
+      "dosen_id": 5,
+      "mahasiswa_ids": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": 6,
+      "kode": "DKV-2A",
+      "nama": "Desain Komunikasi Visual 2A",
+      "waliKelas": "Dr. Rahmat Hidayat",
+      "ruang": "Studio 1",
+      "mata_kuliah_id": 6,
+      "dosen_id": 1,
+      "mahasiswa_ids": [
+        7,
+        8,
+        1
+      ]
+    },
+    {
+      "id": 7,
+      "kode": "TI-5A",
+      "nama": "Teknik Informatika 5A",
+      "waliKelas": "Fajar Nugroho, M.Eng",
+      "ruang": "Lab 401",
+      "mata_kuliah_id": 7,
+      "dosen_id": 7,
+      "mahasiswa_ids": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": 8,
+      "kode": "SI-5B",
+      "nama": "Sistem Informasi 5B",
+      "waliKelas": "Maya Puspita, M.Kom",
+      "ruang": "Ruang 304",
+      "mata_kuliah_id": 8,
+      "dosen_id": 8,
+      "mahasiswa_ids": [
+        2,
+        5
+      ]
+    },
+    {
+      "kode": "TI-3D",
+      "nama": "Teknik Informatika 3D",
+      "ruang": "Lab 333",
+      "waliKelas": "Laras Wulandari, M.Ds",
+      "mata_kuliah_id": 9,
+      "dosen_id": 6,
+      "mahasiswa_ids": [
+        3
+      ],
+      "id": 9
+    },
+    {
+      "kode": "TI-3L",
+      "nama": "Teknik Informatika 3L",
+      "ruang": "Lab 334",
+      "waliKelas": "Dr. Rahmat Hidayat",
+      "mata_kuliah_id": 10,
+      "dosen_id": 1,
+      "mahasiswa_ids": [],
+      "id": 10
+    }
+  ],
+  "mahasiswa": [
+    {
+      "id": 1,
+      "nim": "20211001",
+      "nama": "Budi Santoso",
+      "prodi": "Teknik Informatika",
+      "status": true,
+      "max_sks": 18
+    },
+    {
+      "id": 2,
+      "nim": "20211002",
+      "nama": "Siti Aminah",
+      "prodi": "Sistem Informasi",
+      "status": false,
+      "max_sks": 20
+    },
+    {
+      "id": 3,
+      "nim": "20211003",
+      "nama": "Ahmad Fauzi",
+      "prodi": "Desain Komunikasi Visual",
+      "status": true,
+      "max_sks": 22
+    },
+    {
+      "id": 4,
+      "nim": "20211004",
+      "nama": "Rina Lestari",
+      "prodi": "Teknik Informatika",
+      "status": true,
+      "max_sks": 18
+    },
+    {
+      "id": 5,
+      "nim": "20211005",
+      "nama": "Dimas Pratama",
+      "prodi": "Sistem Informasi",
+      "status": true,
+      "max_sks": 24
+    },
+    {
+      "id": 6,
+      "nim": "20211006",
+      "nama": "Nadia Putri",
+      "prodi": "Manajemen Informatika",
+      "status": false,
+      "max_sks": 21
+    },
+    {
+      "id": 7,
+      "nim": "20211007",
+      "nama": "Rizky Ramadhan",
+      "prodi": "Teknik Informatika",
+      "status": true,
+      "max_sks": 20
+    },
+    {
+      "id": 8,
+      "nim": "20211008",
+      "nama": "Ayu Safitri",
+      "prodi": "Desain Komunikasi Visual",
+      "status": true,
+      "max_sks": 18
+    }
+  ],
+  "mataKuliah": [
+    {
+      "id": 1,
+      "kode": "IF101",
+      "nama": "Pemrograman Web",
+      "sks": 3,
+      "semester": 3
+    },
+    {
+      "id": 2,
+      "kode": "IF102",
+      "nama": "Basis Data",
+      "sks": 3,
+      "semester": 3
+    },
+    {
+      "id": 3,
+      "kode": "IF103",
+      "nama": "Struktur Data",
+      "sks": 3,
+      "semester": 3
+    },
+    {
+      "id": 4,
+      "kode": "IF104",
+      "nama": "Jaringan Komputer",
+      "sks": 3,
+      "semester": 4
+    },
+    {
+      "id": 5,
+      "kode": "IF105",
+      "nama": "Pemrograman Mobile",
+      "sks": 3,
+      "semester": 5
+    },
+    {
+      "id": 6,
+      "kode": "IF106",
+      "nama": "Kecerdasan Buatan",
+      "sks": 3,
+      "semester": 5
+    },
+    {
+      "id": 7,
+      "kode": "SI101",
+      "nama": "Analisis Sistem",
+      "sks": 3,
+      "semester": 4
+    },
+    {
+      "id": 8,
+      "kode": "DKV101",
+      "nama": "Desain Grafis",
+      "sks": 2,
+      "semester": 2
+    },
+    {
+      "id": 9,
+      "kode": "IF107",
+      "nama": "Cloud Computing",
+      "sks": 3,
+      "semester": 6
+    },
+    {
+      "id": 10,
+      "kode": "IF108",
+      "nama": "Keamanan Sistem",
+      "sks": 2,
+      "semester": 6
+    },
+    {
+      "id": 11,
+      "kode": "SI102",
+      "nama": "Manajemen Proyek Sistem Informasi",
+      "sks": 3,
+      "semester": 5
+    }
+  ],
+  "user": [
+    {
+      "id": 1,
+      "name": "Admin 1",
+      "email": "admin@mail.com",
+      "password": "admin123",
+      "role": "admin",
+      "permission": [
+        "dashboard.page",
+        "mahasiswa.page",
+        "mahasiswa.read",
+        "mahasiswa.create",
+        "mahasiswa.update",
+        "mahasiswa.delete",
+        "dosen.page",
+        "dosen.read",
+        "dosen.create",
+        "dosen.update",
+        "dosen.delete",
+        "mataKuliah.page",
+        "mataKuliah.read",
+        "mataKuliah.create",
+        "mataKuliah.update",
+        "mataKuliah.delete",
+        "kelas.page",
+        "kelas.read",
+        "kelas.create",
+        "kelas.update",
+        "kelas.delete",
+        "user.page",
+        "user.read",
+        "user.update",
+        "rencana-studi.page",
+        "rencana-studi.read",
+        "rencana-studi.create",
+        "rencana-studi.update",
+        "rencana-studi.delete"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Mahasiswa 1",
+      "email": "mahasiswa@mail.com",
+      "password": "mahasiswa123",
+      "role": "mahasiswa",
+      "permission": [
+        "dashboard.page",
+        "mahasiswa.page",
+        "mahasiswa.read",
+        "rencana-studi.page",
+        "rencana-studi.read"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Dosen 1",
+      "email": "dosen@mail.com",
+      "password": "dosen123",
+      "role": "dosen",
+      "permission": [
+        "dashboard.page",
+        "dosen.page",
+        "dosen.read",
+        "rencana-studi.page",
+        "rencana-studi.read",
+        "rencana-studi.update"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Operator Akademik",
+      "email": "operator@mail.com",
+      "password": "operator123",
+      "role": "admin",
+      "permission": [
+        "dashboard.page",
+        "mahasiswa.page",
+        "mahasiswa.read",
+        "dosen.page",
+        "dosen.read",
+        "mataKuliah.page",
+        "mataKuliah.read",
+        "kelas.page",
+        "kelas.read",
+        "user.page",
+        "user.read",
+        "rencana-studi.page",
+        "rencana-studi.read",
+        "rencana-studi.create",
+        "rencana-studi.update",
+        "rencana-studi.delete"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Mahasiswa 2",
+      "email": "mahasiswa2@mail.com",
+      "password": "mahasiswa123",
+      "role": "mahasiswa",
+      "permission": [
+        "dashboard.page",
+        "mahasiswa.page",
+        "mahasiswa.read",
+        "rencana-studi.page",
+        "rencana-studi.read"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Mahasiswa 3",
+      "email": "mahasiswa3@mail.com",
+      "password": "mahasiswa123",
+      "role": "mahasiswa",
+      "permission": [
+        "dashboard.page",
+        "mahasiswa.page",
+        "mahasiswa.read",
+        "rencana-studi.page",
+        "rencana-studi.read"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Admin 2",
+      "email": "admin2@mail.com",
+      "password": "admin123",
+      "role": "admin",
+      "permission": [
+        "dashboard.page",
+        "mahasiswa.page",
+        "mahasiswa.read",
+        "dosen.page",
+        "dosen.read",
+        "mataKuliah.page",
+        "mataKuliah.read",
+        "kelas.page",
+        "kelas.read",
+        "user.page",
+        "user.read",
+        "user.update",
+        "rencana-studi.page",
+        "rencana-studi.read",
+        "rencana-studi.create",
+        "rencana-studi.update",
+        "rencana-studi.delete"
+      ]
+    }
+  ]
+}

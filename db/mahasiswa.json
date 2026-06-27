@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nim": "20211001",
+    "nama": "Budi Santoso",
+    "prodi": "Teknik Informatika",
+    "status": true,
+    "max_sks": 18
+  },
+  {
+    "id": 2,
+    "nim": "20211002",
+    "nama": "Siti Aminah",
+    "prodi": "Sistem Informasi",
+    "status": false,
+    "max_sks": 20
+  },
+  {
+    "id": 3,
+    "nim": "20211003",
+    "nama": "Ahmad Fauzi",
+    "prodi": "Desain Komunikasi Visual",
+    "status": true,
+    "max_sks": 22
+  },
+  {
+    "id": 4,
+    "nim": "20211004",
+    "nama": "Rina Lestari",
+    "prodi": "Teknik Informatika",
+    "status": true,
+    "max_sks": 18
+  },
+  {
+    "id": 5,
+    "nim": "20211005",
+    "nama": "Dimas Pratama",
+    "prodi": "Sistem Informasi",
+    "status": true,
+    "max_sks": 24
+  },
+  {
+    "id": 6,
+    "nim": "20211006",
+    "nama": "Nadia Putri",
+    "prodi": "Manajemen Informatika",
+    "status": false,
+    "max_sks": 21
+  },
+  {
+    "id": 7,
+    "nim": "20211007",
+    "nama": "Rizky Ramadhan",
+    "prodi": "Teknik Informatika",
+    "status": true,
+    "max_sks": 20
+  },
+  {
+    "id": 8,
+    "nim": "20211008",
+    "nama": "Ayu Safitri",
+    "prodi": "Desain Komunikasi Visual",
+    "status": true,
+    "max_sks": 18
+  }
+]
